@@ -1,0 +1,55 @@
+Short CME Copper vs. Long LME Copper
+
+Trade size:
+Time horizon:
+Target PnL:
+Stop loss:
+
+
+Process: Macro/fundamentals -> Positioning and Consensus -> Systematic Overlay
+
+Macro/fundamentals
+On June x, Trump signalled potential risk for a 15% copper tariff on xx, with the final decision announced on June 30th. Market participants responded with a rally in the COMEX-LME Copper arb pricing in approx 40% probability of tariff (implied by 7% premium) as physical houses rush to exploit this by moving LME copper to US warehouses.
+
+What’s priced in
+Curve: Backend time-spreads pushed into further backwardation due to shortage
+Physical/fundamental backdrop: inventories drawing
+Vol surface: vol relatively bid but unresponsive in the term structure for both assets, explained by surface being driven mainly by AI/war
+Continued rally even through Fed hawkishness (resiliant, 25 bp selloff in SOFR); limited downside due to growing non-US AI cost-curve (so we have structural rally + esp. Structurally robust for LME, but we have way more juice in the LME for this rally as a general macro play)
+
+LME Copper
+In case of tariff
+Structural AI demand for copper has been concentrated on the CME due to US given tariffs, we see a rally in the arb however with minimal convexity as positioning already at the 99th percentile (no “juice”, CTAs/real money already max long on the CME, frothy)
+With tariff risk, we face structural upside convexity on the LME as non-US demand competes for dwindling supply (e.g. bc of Recent China AI)
+No tariff
+Massive arb unwind (bullish for LME)
+Physical supply still takes time to recover, ongoing inventory draws likely
+keeps time spreads bid and support flat price
+Structural demand for copper due to AI fundamentals + potential for large unwind convexity on the CME may lead to capital reallocating into the LME
+
+CME Copper
+In case of tariff
+Expect CME to rally because of … (esp backend of the curve)
+However expect loss to be relatively constrained due to froth/positioning
+No tariff
+Massive/rapid selloff as premium unwinds (noting that …) leading to stopouts
+Flow becomes the main driver of the CME as positioning already max long chasing the beta to AI base metals have had
+Strong selloff leads to stop losses, CTA unwinds (from SocGen CTA index replication positioning, we see that CTAs are max long CME copper) 
+Extreme downside convexity from both a fundamental and flow perspective
+
+*for later, maybe look deeper into china / numbers / spreads / convexity / vol term structure / surface / risk reversal
+
+Consensus
+Bloomberg: Trafigura moved to withdraw hundreds of millions of dollars of copper from LME warehouses to capture COMEX premium prices; these were the largest LME withdrawal orders since 2013.
+Bloomberg: COMEX outperformance is being driven by tariff speculation and “renewed investor enthusiasm for copper”; positioning is already the most bullish since Dec-2020.
+Mercuria / Nicholas Snowdon: the ex-US copper market is in deficit, with China inventories already drawing; “the focal point of that deficit should move to the LME.”
+Trade implication: the consensus trade is long COMEX tariff optionality, but the cleaner RV is short crowded COMEX policy premium vs long LME scarcity created by the same physical flow.
+See if we can get recent news
+Price action - wanna show ppl r getting excited about our views / drift
+
+Systematic
+Froth unwind on flat price
+Froth driven RV
+
+
+
